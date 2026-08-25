@@ -42,3 +42,30 @@ The project uses a synthetic dataset created specifically for the hiring assessm
 - 💬 Natural-language customer support
 - 🧹 Demo session reset
 - 🏗️ Production architecture and security considerations
+
+  ## 🏗️ Architecture
+                    ┌──────────────────────┐
+                    │       User           │
+                    └──────────┬───────────┘
+                               │
+                               ▼
+                    ┌──────────────────────┐
+                    │    Streamlit UI      │
+                    └──────────┬───────────┘
+                               │
+                               ▼
+                    ┌──────────────────────┐
+                    │   Intent Detection   │
+                    └──────────┬───────────┘
+                               │
+                ┌──────────────┼──────────────┐
+                │              │              │
+                ▼              ▼              ▼
+          Parcel Lookup   Sensitive       Internal
+                          Request          Operations
+                │              │              │
+                ▼              ▼              ▼
+          Customer       Human Review    Investigation
+          Response            │
+                              ▼
+                         Escalation
