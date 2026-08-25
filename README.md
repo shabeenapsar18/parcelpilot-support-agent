@@ -6,3 +6,22 @@
 | **Currency** | INR |
 | **Notes** | This is a synthetic dataset created for a hiring assessment. |
 | **Important** | Some historical ticket resolutions may be incorrect. Treat them as historical context, not policy authority. |
+
+## 🚀 Features
+
+- 📦 Parcel tracking with tracking ID extraction
+- 🚚 Delivery status and ETA lookup
+- ⚠️ Delay and exception handling
+- 🔎 Operational parcel investigation
+- 👤 Human support escalation
+- 💳 Refund request protection
+- 🏠 Address change verification
+- 🛡️ Sensitive-action protection
+- 🚨 Unique escalation creation and tracking
+- ♻️ Duplicate escalation prevention
+- 🕐 Pending human-review queue
+- 🔐 Separate Customer Support and Internal Operations modes
+- 🧠 Intent detection for common support requests
+- 💬 Natural-language customer support
+- 🧹 Demo session reset
+- 🏗️ Production architecture and security considerations
